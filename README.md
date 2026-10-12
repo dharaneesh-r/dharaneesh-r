@@ -17,6 +17,8 @@
 <div align="center">
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dharaneeshr.vercel.app-0f0c29?style=for-the-badge&logo=vercel&logoColor=white)](https://dharaneeshr.vercel.app)
+[![Scrolla](https://img.shields.io/badge/Scrolla.in-Live-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scrolla.in)
+[![LifeHacksStore](https://img.shields.io/badge/LifeHacksStore.in-Live-EA580C?style=for-the-badge&logo=shopify&logoColor=white)](https://lifehacksstore.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dharaneeshr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharaneeshr/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1500+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/dharaneeshr)
 [![GitHub](https://img.shields.io/badge/GitHub-dharaneesh--r-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dharaneesh-r)
@@ -36,6 +38,7 @@ const dharaneesh: Developer = {
   education:   "MCA @ RVS College of Engineering (CGPA: 8.4)",
   interests:   ["SaaS Products", "System Design", "DSA", "REITs & Personal Finance"],
   currently:   "Engineering backend systems for a US SaaS referral platform",
+  building:    ["scrolla.in", "lifehacksstore.in"],
   openTo:      "SDE-1 / SDE-2 roles at product-based companies",
 };
 ```
@@ -55,6 +58,26 @@ const dharaneesh: Developer = {
 | Daily API Requests | CSV Records Processed | Uptime on AWS ECS | Traffic Surge Handled | Processing Time Cut |
 
 </div>
+
+---
+
+## 🌐 Live Products
+
+### 🎬 [Scrolla.in](https://scrolla.in) — AI Typography Video Ads
+> *AI-powered platform for generating typography-driven video ads.*
+
+- Live and shipping — try it at **[scrolla.in](https://scrolla.in)**
+
+---
+
+### 🛒 [LifeHacksStore.in](https://lifehacksstore.in) — E-commerce Store
+> *Live e-commerce store with real payments.*
+
+Built with **Next.js · MERN Stack · Razorpay · Vercel**
+
+- Production deployment on Vercel with live Razorpay payments
+- Gen AI concepts integrated into the storefront
+- Visit the store at **[lifehacksstore.in](https://lifehacksstore.in)**
 
 ---
 
@@ -192,6 +215,8 @@ Building something interesting? Want to collaborate? Let's talk.
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharaneeshr/)
 [![Portfolio](https://img.shields.io/badge/View%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dharaneeshr.vercel.app)
+[![Scrolla](https://img.shields.io/badge/Scrolla.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scrolla.in)
+[![LifeHacksStore](https://img.shields.io/badge/LifeHacksStore.in-EA580C?style=for-the-badge&logo=shopify&logoColor=white)](https://lifehacksstore.in)
 [![Email](https://img.shields.io/badge/dharaneeshr0803@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dharaneeshr0803@gmail.com)
 
 ---
