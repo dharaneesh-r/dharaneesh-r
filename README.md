@@ -299,10 +299,6 @@ My developer portfolio with projects, experience, and contact details, live at [
 
 <br/>
 
-<img src="https://github-readme-activity-graph.vercel.app/graph?username=dharaneesh-r&theme=tokyo-night&hide_border=true&color=a78bfa&line=7c3aed&point=ffffff" alt="Activity graph" />
-
-<br/><br/>
-
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake.svg" />
