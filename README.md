@@ -3,7 +3,7 @@
 <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:4c1d95,100:7C3AED&height=230&section=header&text=Dharaneesh%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=58&descSize=18&descColor=e9d5ff" width="100%" alt="Dharaneesh R" />
 
 <a href="https://dharaneeshr.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;Building+a+desktop+trading+research+app;Open+to+SDE-1+%2F+SDE-2+Roles+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;RAG+%7C+Vector+Embeddings+%7C+AI+Agents;Building+a+desktop+trading+research+app;Open+to+SDE-1+%2F+SDE-2+Roles+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
 <br/><br/>
@@ -30,7 +30,7 @@ const dharaneesh: Developer = {
   location:  "Coimbatore, Tamil Nadu, India 🇮🇳",
   education: "MCA @ RVS College of Engineering (CGPA 8.4)",
   stack:     ["Node.js", "NestJS", "React/Next.js", "MongoDB", "AWS", "TypeScript"],
-  interests: ["SaaS Products", "System Design", "DSA", "Personal Finance & Investing"],
+  interests: ["SaaS Products", "System Design", "Gen AI (RAG, Agents)", "DSA", "Personal Finance & Investing"],
   building:  ["scrolla.in", "lifehacksstore.in", "Dev Terminal (desktop app)"],
   openTo:    "SDE-1 / SDE-2 at product-based companies",
 };
@@ -101,8 +101,38 @@ Next.js · MERN · Razorpay · Vercel. Production deployment with Gen AI concept
 | **🖥️ Desktop** | Turns web technology into installable Windows/Mac apps | <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" /> |
 | **⚙️ Backend** | The servers and APIs that work behind the scenes | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/REST_APIs-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="REST APIs" /> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" /> |
 | **🗄️ Databases** | Where application data is stored | <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" /> |
+| **🤖 Gen AI** | AI features that read, search, and take action on data | <img src="https://img.shields.io/badge/RAG-7C3AED?style=flat-square" alt="RAG" /> <img src="https://img.shields.io/badge/Vector_Embeddings-6D28D9?style=flat-square" alt="Vector Embeddings" /> <img src="https://img.shields.io/badge/Semantic_Search-5B21B6?style=flat-square" alt="Semantic Search" /> <img src="https://img.shields.io/badge/AI_Agents-4C1D95?style=flat-square" alt="AI Agents" /> <img src="https://img.shields.io/badge/Tool_Calling-4338CA?style=flat-square" alt="Tool Calling" /> <img src="https://img.shields.io/badge/Prompt_Engineering-2563EB?style=flat-square" alt="Prompt Engineering" /> <img src="https://img.shields.io/badge/Claude_API-D97757?style=flat-square&logo=anthropic&logoColor=white" alt="Claude API" /> <img src="https://img.shields.io/badge/OpenAI_API-412991?style=flat-square&logo=openai&logoColor=white" alt="OpenAI API" /> <img src="https://img.shields.io/badge/LangChain-1C3C3C?style=flat-square&logo=langchain&logoColor=white" alt="LangChain" /> <img src="https://img.shields.io/badge/Vector_Search-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="Vector Search" /> |
 | **☁️ Cloud & DevOps** | Hosting, packaging, and automatic deployment | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/CircleCI-343434?style=flat-square&logo=circleci&logoColor=white" alt="CircleCI" /> |
 | **📈 Monitoring** | Watching live apps to catch problems early | <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" /> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" /> <img src="https://img.shields.io/badge/Kibana-E8478B?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" /> |
+
+---
+
+## 🤖 Gen AI & LLM Engineering
+
+Concepts I work with, in plain English:
+
+| Concept | What it means |
+|:--|:--|
+| **RAG** (Retrieval-Augmented Generation) | The AI looks up your own documents first, then answers using them, so replies are accurate and grounded instead of guessed |
+| **Vector embeddings** | Turning text into numbers so a computer can measure how similar two pieces of text are in *meaning* |
+| **Vector database / semantic search** | Storing those numbers and searching by meaning ("refund policy") instead of exact keywords |
+| **Retrieval** | Finding the most relevant chunks of data to hand to the AI before it answers |
+| **AI agents & tool calling** | AI that can decide to call APIs, query databases, or run actions to finish a task, not just chat |
+| **Prompt engineering** | Writing clear instructions and context so the model gives reliable, structured output |
+
+```mermaid
+flowchart LR
+    A[Documents, PDFs, web pages] --> B[Split into chunks]
+    B --> C[Create embeddings<br/>text to numbers]
+    C --> D[(Vector database)]
+    U[User question] --> E[Embed the question]
+    E --> F[Semantic search<br/>retrieve best matches]
+    D --> F
+    F --> G[LLM + retrieved context]
+    G --> H[Grounded answer]
+    G -. needs live data or action .-> T[Agent calls tools and APIs]
+    T --> G
+```
 
 ---
 
