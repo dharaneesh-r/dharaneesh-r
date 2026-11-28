@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/header.svg" width="100%" alt="Dharaneesh R - Full Stack Developer, SaaS Engineer, Builder" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:4c1d95,100:7C3AED&height=230&section=header&text=Dharaneesh%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=58&descSize=18&descColor=e9d5ff" width="100%" alt="Dharaneesh R" />
 
 <a href="https://dharaneeshr.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;RAG+%7C+Vector+Embeddings+%7C+AI+Agents;Building+a+desktop+trading+research+app;Open+to+SDE-1+%2F+SDE-2+Roles+%F0%9F%9A%80" alt="Typing SVG" />
