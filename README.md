@@ -1,28 +1,21 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:24243e&height=200&section=header&text=Dharaneesh%20R&fontSize=56&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=58&descSize=18&descColor=a0a0c0" />
-
-</div>
-
-<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Dharaneesh%20R&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=62&descSize=18&descColor=a0a0c0" width="100%" />
 
 <a href="https://dharaneeshr.vercel.app">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=7C3AED&center=true&vCenter=true&width=600&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;Open+to+SDE-1+%2F+SDE-2+Opportunities+%F0%9F%9A%80" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;Building+a+desktop+trading+research+app;Open+to+SDE-1+%2F+SDE-2+Roles+%F0%9F%9A%80" alt="Typing SVG" />
 </a>
 
-</div>
-
-<br/>
-
-<div align="center">
+<br/><br/>
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-dharaneeshr.vercel.app-0f0c29?style=for-the-badge&logo=vercel&logoColor=white)](https://dharaneeshr.vercel.app)
 [![Scrolla](https://img.shields.io/badge/Scrolla.in-Live-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scrolla.in)
 [![LifeHacksStore](https://img.shields.io/badge/LifeHacksStore.in-Live-EA580C?style=for-the-badge&logo=shopify&logoColor=white)](https://lifehacksstore.in)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-dharaneeshr-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharaneeshr/)
 [![LeetCode](https://img.shields.io/badge/LeetCode-1500+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black)](https://leetcode.com/dharaneeshr)
-[![GitHub](https://img.shields.io/badge/GitHub-dharaneesh--r-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/dharaneesh-r)
 [![Email](https://img.shields.io/badge/Email-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dharaneeshr0803@gmail.com)
+
+<img src="https://komarev.com/ghpvc/?username=dharaneesh-r&color=7c3aed&style=flat-square&label=Profile+Views" alt="Profile Views" />
 
 </div>
 
@@ -32,52 +25,70 @@
 
 ```typescript
 const dharaneesh: Developer = {
-  role:        "Full Stack Developer (Backend-leaning)",
-  company:     "TenExt Technologies → Client: Friendbuy, USA",
-  location:    "Coimbatore, Tamil Nadu, India 🇮🇳",
-  education:   "MCA @ RVS College of Engineering (CGPA: 8.4)",
-  interests:   ["SaaS Products", "System Design", "DSA", "REITs & Personal Finance"],
-  currently:   "Engineering backend systems for a US SaaS referral platform",
-  building:    ["scrolla.in", "lifehacksstore.in"],
-  openTo:      "SDE-1 / SDE-2 roles at product-based companies",
+  role:      "Full Stack Developer (Backend-leaning)",
+  company:   "Nearle Technologies → Clients: Friendbuy (USA), Doormile",
+  location:  "Coimbatore, Tamil Nadu, India 🇮🇳",
+  education: "MCA @ RVS College of Engineering (CGPA 8.4)",
+  stack:     ["Node.js", "NestJS", "React/Next.js", "MongoDB", "AWS", "TypeScript"],
+  interests: ["SaaS Products", "System Design", "DSA", "Personal Finance & Investing"],
+  building:  ["scrolla.in", "lifehacksstore.in", "Dev Terminal (desktop app)"],
+  openTo:    "SDE-1 / SDE-2 at product-based companies",
 };
 ```
 
-> I build **production-grade backend systems** that handle real scale —  
-> 500K+ daily requests, 1M+ record pipelines, 99.9% uptime. I care about  
-> clean architecture, measurable performance, and shipping things that work.
+> I build **production-grade backend systems** that handle real scale:
+> 500K+ daily requests, 1M+ record pipelines, 99.9% uptime.
+> I care about clean architecture, measurable performance, and shipping things that work.
 
 ---
 
-## 🏗️ What I've Shipped at Scale
+## 🏗️ Impact at a Glance
 
 <div align="center">
 
-| 🚀 500K+ | 📦 1M+ | ✅ 99.9% | ⚡ 3x | ✂️ 40% |
+| 🚀 **500K+** | 📦 **1M+** | ✅ **99.9%** | ⚡ **3x** | ✂️ **40%** |
 |:---:|:---:|:---:|:---:|:---:|
-| Daily API Requests | CSV Records Processed | Uptime on AWS ECS | Traffic Surge Handled | Processing Time Cut |
+| Daily API requests | CSV records processed | Uptime on AWS ECS | Traffic surge handled | Processing time cut |
 
 </div>
 
 ---
 
-## 🌐 Live Products
+## 🔭 Currently
 
-### 🎬 [Scrolla.in](https://scrolla.in) — AI Typography Video Ads
-> *AI-powered platform for generating typography-driven video ads.*
-
-- Live and shipping — try it at **[scrolla.in](https://scrolla.in)**
+- 🖥️ Building **Dev Terminal**, a local-first desktop app for stock charting + research (Electron, React, TypeScript, MongoDB, Lightweight Charts)
+- 🏭 Engineering backend systems for a US SaaS referral platform and a real-time logistics platform
+- 🎬 Growing **Scrolla.in** and **LifeHacksStore.in**
+- 🧠 Sharpening DSA and system design
 
 ---
 
-### 🛒 [LifeHacksStore.in](https://lifehacksstore.in) — E-commerce Store
-> *Live e-commerce store with real payments.*
+## 🌐 Live Products
 
-Built with **Next.js · MERN Stack · Razorpay · Vercel**
+<table>
+<tr>
+<td width="50%" valign="top">
 
-- Production deployment on Vercel with live Razorpay payments
-- Gen AI concepts integrated into the storefront
-- Visit the store at **[lifehacksstore.in](https://lifehacksstore.in)**
+### 🎬 [Scrolla.in](https://scrolla.in)
+**AI Typography Video Ads**
+
+AI-powered platform for generating typography-driven video ads.
+
+[![Visit](https://img.shields.io/badge/Visit-scrolla.in-7C3AED?style=flat-square)](https://scrolla.in)
+
+</td>
+<td width="50%" valign="top">
+
+### 🛒 [LifeHacksStore.in](https://lifehacksstore.in)
+**E-commerce with live payments**
+
+Next.js · MERN · Razorpay · Vercel. Production deployment with Gen AI concepts in the storefront.
+
+[![Visit](https://img.shields.io/badge/Visit-lifehacksstore.in-EA580C?style=flat-square)](https://lifehacksstore.in)
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -85,90 +96,82 @@ Built with **Next.js · MERN Stack · Razorpay · Vercel**
 
 <div align="center">
 
-**Languages**
+<img src="https://skillicons.dev/icons?i=ts,js,java&perline=8" alt="Languages" /><br/>
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,electron&perline=8" alt="Frontend and Desktop" /><br/>
+<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express&perline=8" alt="Backend" /><br/>
+<img src="https://skillicons.dev/icons?i=mongodb,postgres&perline=8" alt="Databases" /><br/>
+<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,circleci&perline=8" alt="Cloud and DevOps" /><br/>
+<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&perline=8" alt="Observability" />
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frontend**
-
-![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
-![Next.js](https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=nextdotjs&logoColor=white)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
-![Redux](https://img.shields.io/badge/Redux-764ABC?style=for-the-badge&logo=redux&logoColor=white)
-
-**Backend**
-
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![NestJS](https://img.shields.io/badge/NestJS-E0234E?style=for-the-badge&logo=nestjs&logoColor=white)
-![Express](https://img.shields.io/badge/Express-000000?style=for-the-badge&logo=express&logoColor=white)
-![REST API](https://img.shields.io/badge/REST-009688?style=for-the-badge&logo=fastapi&logoColor=white)
-
-**Databases**
-
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=for-the-badge&logo=postgresql&logoColor=white)
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=for-the-badge&logo=amazondynamodb&logoColor=white)
-
-**Cloud & DevOps**
-
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonaws&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=githubactions&logoColor=white)
-![CircleCI](https://img.shields.io/badge/CircleCI-343434?style=for-the-badge&logo=circleci&logoColor=white)
-
-**Observability**
-
-![Prometheus](https://img.shields.io/badge/Prometheus-E6522C?style=for-the-badge&logo=prometheus&logoColor=white)
-![Grafana](https://img.shields.io/badge/Grafana-F46800?style=for-the-badge&logo=grafana&logoColor=white)
-![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
-![Kibana](https://img.shields.io/badge/Kibana-E8478B?style=for-the-badge&logo=kibana&logoColor=white)
+<sub>Also: DynamoDB · REST · WebSockets · Kibana</sub>
 
 </div>
 
 ---
 
+## 🧩 Architecture I Work With
+
+```mermaid
+flowchart LR
+    C[Web / Mobile Clients] --> G[API Gateway / ALB]
+    G --> S1[Node.js / NestJS Services on AWS ECS]
+    S1 --> D1[(MongoDB)]
+    S1 --> D2[(DynamoDB)]
+    S1 --> Q[Queues / Workers<br/>CSV pipelines 1M+ records]
+    S1 -. metrics .-> P[Prometheus + Grafana]
+    S1 -. logs .-> E[Elasticsearch + Kibana]
+```
+
+---
+
 ## 🔥 Featured Projects
 
-### 🏦 [Investoproweal](https://github.com/dharaneesh-r/investoproweal) — Investment & Wealth Tracker
-> *Track investments, visualize portfolio performance, and plan wealth growth.*
+<table>
+<tr>
+<td width="50%" valign="top">
 
-Built with **JavaScript · React · Node.js**
+### 🏦 [Investoproweal](https://github.com/dharaneesh-r/investoproweal)
+**Investment & Wealth Tracker**
 
-- Portfolio tracking with real-time data visualization
-- Wealth planning tools with goal-based projections
+Track investments, visualize portfolio performance, and plan wealth growth.
 
----
+`JavaScript` `React` `Node.js`
 
-### ₿ [Crypto Marketplace](https://github.com/dharaneesh-r/crypto-marketplace) — Trading UI
-> *Modern crypto trading marketplace interface with live data integration.*
+</td>
+<td width="50%" valign="top">
 
-Built with **JavaScript · React · REST APIs**
+### ₿ [Crypto Marketplace](https://github.com/dharaneesh-r/crypto-marketplace)
+**Trading UI**
 
-- Real-time crypto price feeds and trading interface
-- Clean, responsive UI with live market data
+Modern crypto trading interface with live price feeds and responsive design.
 
----
+`JavaScript` `React` `REST APIs`
 
-### 🔧 [Node Backend Dev](https://github.com/dharaneesh-r/node_backend_development) — REST API Boilerplate
-> *Production-ready Node.js backend architecture with auth, routing, and error handling.*
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
 
-Built with **Node.js · Express · MongoDB · JWT**
+### 🔧 [Node Backend Dev](https://github.com/dharaneesh-r/node_backend_development)
+**REST API Boilerplate**
 
-- Scalable MVC architecture with full authentication flow
-- Reusable boilerplate for rapid API development
+Production-ready Node.js architecture with auth, routing, and error handling.
 
----
+`Node.js` `Express` `MongoDB` `JWT`
 
-### 🚀 [DevOps Stack](https://github.com/dharaneesh-r/devops-stack) — Full CI/CD Setup
-> *Docker + GitHub Actions CI/CD pipeline — zero-downtime deployments.*
+</td>
+<td width="50%" valign="top">
 
-Built with **Docker · GitHub Actions · YAML**
+### 🚀 [DevOps Stack](https://github.com/dharaneesh-r/devops-stack)
+**CI/CD Pipeline**
 
-- Automated build, test, and deploy pipeline
-- Container orchestration with zero-downtime rollouts
+Docker + GitHub Actions pipeline with zero-downtime deployments.
+
+`Docker` `GitHub Actions` `YAML`
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -176,16 +179,25 @@ Built with **Docker · GitHub Actions · YAML**
 
 <div align="center">
 
-<img src="https://github-readme-stats.vercel.app/api?username=dharaneesh-r&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&title_color=7c3aed&icon_color=7c3aed" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharaneesh-r&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=7c3aed" height="165"/>
+<img src="https://github-readme-stats.vercel.app/api?username=dharaneesh-r&show_icons=true&theme=tokyonight&hide_border=true&count_private=true&rank_icon=github&title_color=a78bfa&icon_color=7c3aed" height="170" alt="GitHub stats" />
+<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=dharaneesh-r&layout=compact&theme=tokyonight&hide_border=true&langs_count=8&title_color=a78bfa" height="170" alt="Top languages" />
 
 <br/>
 
-![GitHub Streak](https://streak-stats.demolab.com?user=dharaneesh-r&theme=tokyonight&hide_border=true&ring=7c3aed&fire=7c3aed&currStreakLabel=7c3aed)
+<img src="https://streak-stats.demolab.com?user=dharaneesh-r&theme=tokyonight&hide_border=true&ring=7c3aed&fire=a78bfa&currStreakLabel=a78bfa" alt="GitHub streak" />
 
 <br/>
 
-![Activity Graph](https://github-readme-activity-graph.vercel.app/graph?username=dharaneesh-r&theme=tokyo-night&hide_border=true&color=7c3aed&line=7c3aed&point=ffffff)
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=dharaneesh-r&theme=tokyo-night&hide_border=true&color=a78bfa&line=7c3aed&point=ffffff" alt="Activity graph" />
+
+<br/><br/>
+
+<!-- Contribution snake: needs the workflow in .github/workflows/snake.yml -->
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake.svg" />
+  <img alt="Contribution snake" src="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake-dark.svg" />
+</picture>
 
 </div>
 
@@ -195,13 +207,13 @@ Built with **Docker · GitHub Actions · YAML**
 
 <div align="center">
 
-![Trophies](https://github-profile-trophy.vercel.app/?username=dharaneesh-r&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7)
+<img src="https://github-profile-trophy.vercel.app/?username=dharaneesh-r&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
 
 <br/>
 
-🦈 **Pull Shark x2** &nbsp;·&nbsp; ⚡ **YOLO** &nbsp;·&nbsp; 👥 **Pair Extraordinaire** &nbsp;·&nbsp; 🎯 **Quickdraw**
+🦈 **Pull Shark x2** · ⚡ **YOLO** · 👥 **Pair Extraordinaire** · 🎯 **Quickdraw**
 
-**LeetCode: 1500+ Rating · 130+ Problems Solved**
+**LeetCode:** 1500+ rating · 130+ problems solved
 
 </div>
 
@@ -211,20 +223,16 @@ Built with **Docker · GitHub Actions · YAML**
 
 <div align="center">
 
-Building something interesting? Want to collaborate? Let's talk.
+Hiring for backend / full-stack, or building something interesting? Let's talk.
 
 [![LinkedIn](https://img.shields.io/badge/Connect%20on%20LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/dharaneeshr/)
 [![Portfolio](https://img.shields.io/badge/View%20Portfolio-000000?style=for-the-badge&logo=vercel&logoColor=white)](https://dharaneeshr.vercel.app)
-[![Scrolla](https://img.shields.io/badge/Scrolla.in-7C3AED?style=for-the-badge&logo=googlechrome&logoColor=white)](https://scrolla.in)
-[![LifeHacksStore](https://img.shields.io/badge/LifeHacksStore.in-EA580C?style=for-the-badge&logo=shopify&logoColor=white)](https://lifehacksstore.in)
 [![Email](https://img.shields.io/badge/dharaneeshr0803@gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:dharaneeshr0803@gmail.com)
 
----
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" />
+<br/>
 
 *"Build it. Measure it. Scale it."*
 
-![Profile Views](https://komarev.com/ghpvc/?username=dharaneesh-r&color=7c3aed&style=for-the-badge&label=Profile+Views)
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%" />
 
 </div>
