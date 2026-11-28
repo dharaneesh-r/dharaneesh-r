@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=venom&color=0:0f0c29,50:302b63,100:24243e&height=240&section=header&text=Dharaneesh%20R&fontSize=60&fontColor=ffffff&fontAlignY=40&animation=twinkling&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=62&descSize=18&descColor=a0a0c0" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,45:4c1d95,100:7C3AED&height=230&section=header&text=Dharaneesh%20R&fontSize=58&fontColor=ffffff&fontAlignY=38&animation=fadeIn&desc=Full%20Stack%20Developer%20%7C%20SaaS%20Engineer%20%7C%20Builder&descAlignY=58&descSize=18&descColor=e9d5ff" width="100%" alt="Dharaneesh R" />
 
 <a href="https://dharaneeshr.vercel.app">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1000&color=A78BFA&center=true&vCenter=true&width=640&height=50&lines=Backend+Engineer+%7C+SaaS+Builder;Node.js+%7C+NestJS+%7C+AWS+%7C+TypeScript;500K%2B+Daily+Requests+%7C+99.9%25+Uptime;Building+a+desktop+trading+research+app;Open+to+SDE-1+%2F+SDE-2+Roles+%F0%9F%9A%80" alt="Typing SVG" />
@@ -94,18 +94,15 @@ Next.js · MERN · Razorpay · Vercel. Production deployment with Gen AI concept
 
 ## 🛠️ Tech Stack
 
-<div align="center">
-
-<img src="https://skillicons.dev/icons?i=ts,js,java&perline=8" alt="Languages" /><br/>
-<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,redux,electron&perline=8" alt="Frontend and Desktop" /><br/>
-<img src="https://skillicons.dev/icons?i=nodejs,nestjs,express&perline=8" alt="Backend" /><br/>
-<img src="https://skillicons.dev/icons?i=mongodb,postgres&perline=8" alt="Databases" /><br/>
-<img src="https://skillicons.dev/icons?i=aws,docker,kubernetes,githubactions,circleci&perline=8" alt="Cloud and DevOps" /><br/>
-<img src="https://skillicons.dev/icons?i=prometheus,grafana,elasticsearch&perline=8" alt="Observability" />
-
-<sub>Also: DynamoDB · REST · WebSockets · Kibana</sub>
-
-</div>
+| Area | What it is for | Technologies |
+|:--|:--|:--|
+| **💬 Languages** | The programming languages I write code in | <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" /> <img src="https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black" alt="JavaScript" /> <img src="https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white" alt="Java" /> |
+| **🎨 Frontend** | What users see and click: websites and app screens | <img src="https://img.shields.io/badge/React-61DAFB?style=flat-square&logo=react&logoColor=black" alt="React" /> <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" /> <img src="https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white" alt="Tailwind CSS" /> <img src="https://img.shields.io/badge/Redux-764ABC?style=flat-square&logo=redux&logoColor=white" alt="Redux" /> |
+| **🖥️ Desktop** | Turns web technology into installable Windows/Mac apps | <img src="https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white" alt="Electron" /> |
+| **⚙️ Backend** | The servers and APIs that work behind the scenes | <img src="https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node.js" /> <img src="https://img.shields.io/badge/NestJS-E0234E?style=flat-square&logo=nestjs&logoColor=white" alt="NestJS" /> <img src="https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white" alt="Express" /> <img src="https://img.shields.io/badge/REST_APIs-85EA2D?style=flat-square&logo=swagger&logoColor=black" alt="REST APIs" /> <img src="https://img.shields.io/badge/WebSockets-010101?style=flat-square&logo=socketdotio&logoColor=white" alt="WebSockets" /> |
+| **🗄️ Databases** | Where application data is stored | <img src="https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white" alt="MongoDB" /> <img src="https://img.shields.io/badge/PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" /> <img src="https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white" alt="DynamoDB" /> |
+| **☁️ Cloud & DevOps** | Hosting, packaging, and automatic deployment | <img src="https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white" alt="AWS" /> <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" /> <img src="https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white" alt="Kubernetes" /> <img src="https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" /> <img src="https://img.shields.io/badge/CircleCI-343434?style=flat-square&logo=circleci&logoColor=white" alt="CircleCI" /> |
+| **📈 Monitoring** | Watching live apps to catch problems early | <img src="https://img.shields.io/badge/Prometheus-E6522C?style=flat-square&logo=prometheus&logoColor=white" alt="Prometheus" /> <img src="https://img.shields.io/badge/Grafana-F46800?style=flat-square&logo=grafana&logoColor=white" alt="Grafana" /> <img src="https://img.shields.io/badge/Elasticsearch-005571?style=flat-square&logo=elasticsearch&logoColor=white" alt="Elasticsearch" /> <img src="https://img.shields.io/badge/Kibana-E8478B?style=flat-square&logo=kibana&logoColor=white" alt="Kibana" /> |
 
 ---
 
@@ -130,6 +127,16 @@ flowchart LR
 <tr>
 <td width="50%" valign="top">
 
+### 🖥️ Dev Terminal <sub>(in progress)</sub>
+**Desktop Trading Research App**
+
+Local-first charting + research workspace for Indian markets with watchlists, notes, and screener.
+
+`Electron` `React` `TypeScript` `MongoDB`
+
+</td>
+<td width="50%" valign="top">
+
 ### 🏦 [Investoproweal](https://github.com/dharaneesh-r/investoproweal)
 **Investment & Wealth Tracker**
 
@@ -138,6 +145,8 @@ Track investments, visualize portfolio performance, and plan wealth growth.
 `JavaScript` `React` `Node.js`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### ₿ [Crypto Marketplace](https://github.com/dharaneesh-r/crypto-marketplace)
@@ -148,8 +157,6 @@ Modern crypto trading interface with live price feeds and responsive design.
 `JavaScript` `React` `REST APIs`
 
 </td>
-</tr>
-<tr>
 <td width="50%" valign="top">
 
 ### 🔧 [Node Backend Dev](https://github.com/dharaneesh-r/node_backend_development)
@@ -160,6 +167,8 @@ Production-ready Node.js architecture with auth, routing, and error handling.
 `Node.js` `Express` `MongoDB` `JWT`
 
 </td>
+</tr>
+<tr>
 <td width="50%" valign="top">
 
 ### 🚀 [DevOps Stack](https://github.com/dharaneesh-r/devops-stack)
@@ -168,6 +177,16 @@ Production-ready Node.js architecture with auth, routing, and error handling.
 Docker + GitHub Actions pipeline with zero-downtime deployments.
 
 `Docker` `GitHub Actions` `YAML`
+
+</td>
+<td width="50%" valign="top">
+
+### 📦 env-schema-validator
+**Open-source npm package**
+
+Zero-dependency, TypeScript-first environment variable validation.
+
+`TypeScript` `npm`
 
 </td>
 </tr>
@@ -192,7 +211,6 @@ Docker + GitHub Actions pipeline with zero-downtime deployments.
 
 <br/><br/>
 
-<!-- Contribution snake: needs the workflow in .github/workflows/snake.yml -->
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/dharaneesh-r/dharaneesh-r/output/github-snake.svg" />
@@ -207,13 +225,15 @@ Docker + GitHub Actions pipeline with zero-downtime deployments.
 
 <div align="center">
 
-<img src="https://github-profile-trophy.vercel.app/?username=dharaneesh-r&theme=tokyonight&no-frame=true&no-bg=true&margin-w=8&column=7" alt="Trophies" />
+<img src="https://img.shields.io/badge/🦈_Pull_Shark-x2-7C3AED?style=for-the-badge" alt="Pull Shark x2" />
+<img src="https://img.shields.io/badge/⚡_YOLO-Earned-F59E0B?style=for-the-badge" alt="YOLO" />
+<img src="https://img.shields.io/badge/👥_Pair_Extraordinaire-Earned-0EA5E9?style=for-the-badge" alt="Pair Extraordinaire" />
+<img src="https://img.shields.io/badge/🎯_Quickdraw-Earned-EF4444?style=for-the-badge" alt="Quickdraw" />
 
 <br/>
 
-🦈 **Pull Shark x2** · ⚡ **YOLO** · 👥 **Pair Extraordinaire** · 🎯 **Quickdraw**
-
-**LeetCode:** 1500+ rating · 130+ problems solved
+<img src="https://img.shields.io/badge/LeetCode_Rating-1500+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode rating" />
+<img src="https://img.shields.io/badge/Problems_Solved-130+-FFA116?style=for-the-badge&logo=leetcode&logoColor=black" alt="LeetCode solved" />
 
 </div>
 
@@ -233,6 +253,6 @@ Hiring for backend / full-stack, or building something interesting? Let's talk.
 
 *"Build it. Measure it. Scale it."*
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:24243e,50:302b63,100:0f0c29&height=120&section=footer&animation=fadeIn" width="100%" />
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:7C3AED,55:4c1d95,100:0f0c29&height=120&section=footer" width="100%" alt="" />
 
 </div>
