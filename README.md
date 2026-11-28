@@ -167,6 +167,58 @@ Local-first charting + research workspace for Indian markets with watchlists, no
 </td>
 <td width="50%" valign="top">
 
+### 🎬 Kinetic UI
+**AI Kinetic Typography Ads Generation**
+
+Frontend of the AI-powered kinetic typography video ads platform, live at [scrolla.in](https://scrolla.in).
+
+`TypeScript`
+
+<img src="https://img.shields.io/badge/🔒_Private_repo-6B7280?style=flat-square" alt="Private repo" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🧠 Kinetic Backend
+**Backend for the Ads Platform**
+
+Server-side APIs powering kinetic typography ad generation, live at [scrolla.in](https://scrolla.in).
+
+`JavaScript` `Node.js`
+
+<img src="https://img.shields.io/badge/🔒_Private_repo-6B7280?style=flat-square" alt="Private repo" />
+
+</td>
+<td width="50%" valign="top">
+
+### 🛍️ E-commerce Frontend
+**Storefront UI**
+
+Customer-facing storefront for the e-commerce platform, live at [lifehacksstore.in](https://lifehacksstore.in).
+
+`JavaScript`
+
+<img src="https://img.shields.io/badge/🔒_Private_repo-6B7280?style=flat-square" alt="Private repo" />
+
+</td>
+</tr>
+<tr>
+<td width="50%" valign="top">
+
+### 🛒 E-commerce Backend
+**Store APIs**
+
+Backend APIs for the e-commerce platform behind [lifehacksstore.in](https://lifehacksstore.in).
+
+`JavaScript` `Node.js`
+
+<img src="https://img.shields.io/badge/🔒_Private_repo-6B7280?style=flat-square" alt="Private repo" />
+
+</td>
+<td width="50%" valign="top">
+
 ### 🏦 [Investoproweal](https://github.com/dharaneesh-r/investoproweal)
 **Investment & Wealth Tracker**
 
@@ -217,6 +269,16 @@ Docker + GitHub Actions pipeline with zero-downtime deployments.
 Zero-dependency, TypeScript-first environment variable validation.
 
 `TypeScript` `npm`
+
+</td>
+</tr>
+<tr>
+<td colspan="2" valign="top">
+
+### 🌐 [Portfolio](https://github.com/dharaneesh-r/portfolio)
+**Personal Portfolio Website**
+
+My developer portfolio with projects, experience, and contact details, live at [dharaneeshr.vercel.app](https://dharaneeshr.vercel.app).
 
 </td>
 </tr>
